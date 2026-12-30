@@ -14,7 +14,7 @@
     <a class="brand" href="index.html"><svg viewBox="0 0 66 66" aria-hidden="true"><clipPath id="coin"><circle cx="33" cy="33" r="33"/></clipPath><g clip-path="url(#coin)"><path class="mark-jib" d="M0 0H37Q33 27 7 49H0Z"/><path class="mark-main" d="M44 0H66V49H16Q41 27 44 0Z"/><path class="mark-main" d="M0 55.500H66V66H0Z"/></g></svg>orza</a>
     <div class="sheet">
     <h1>Privacy Policy</h1>
-    <div class="updated">Last updated: December 30, 2026</div>
+    <div class="updated">Last updated: December 31, 2026</div>
 
     <h2>1. Introduction</h2>
     <p>
@@ -82,17 +82,29 @@
 
     <h3>2.5 Licence Data (Windows App)</h3>
     <p>
-      The Windows app needs a licence and shows no ads. It starts with a free trial, which you can
-      extend with a licence code. To know whether your access is valid, we store with your account:
+      The Windows app needs a licence and shows no ads. It starts with a free trial. After it you
+      can buy a yearly licence or use a licence code. To know whether your access is valid, we store
+      with your account:
     </p>
     <ul>
-      <li>Whether your access comes from the free trial or from a code, and which code you used</li>
+      <li>Whether your access comes from the free trial, a payment or a code, and which code you used</li>
       <li>The dates your access starts and ends, and when it was granted</li>
+      <li>If you buy a licence: the references of your Stripe customer record, subscription and invoices, whether the subscription is active, and when it renews</li>
     </ul>
     <p>
       This information is not end-to-end encrypted, because our server has to check it. The app
       also keeps an encrypted copy of your licence status on your computer, so that it can work
       offline for a limited time.
+    </p>
+    <p>
+      Payments for the yearly licence are handled by <strong>Stripe</strong>, which sells it to you
+      through its service Link. When you choose to buy, we send Stripe your email address and the
+      internal identifier of your account, so that the licence reaches the right account. You give
+      your name, card and billing details directly to Stripe. We never receive your full card number.
+      In our Stripe account we can see your name, email address, country and purchases, to help you
+      and to keep our accounts. Stripe decides on its own how it uses the data it needs to sell to
+      you, collect tax and prevent fraud. See
+      <a href="https://stripe.com/privacy" target="_blank">Stripe's Privacy Policy</a>.
     </p>
 
     <h2>3. How We Use Your Data and Our Legal Basis</h2>
@@ -119,6 +131,16 @@
         <td>Performance of a contract</td>
       </tr>
       <tr>
+        <td>Purchases of the yearly licence</td>
+        <td>Selling the licence, renewals, refunds and support</td>
+        <td>Performance of a contract</td>
+      </tr>
+      <tr>
+        <td>Records of sales</td>
+        <td>Keeping our accounts</td>
+        <td>Legal obligation (tax and accounting law)</td>
+      </tr>
+      <tr>
         <td>Account &amp; security data</td>
         <td>Keeping your account and data secure</td>
         <td>Legitimate interests (security of the service)</td>
@@ -135,6 +157,7 @@
     <p>We use the following service providers to operate Orza:</p>
     <ul>
       <li><strong>Supabase</strong> — hosts your account, your licence data and your encrypted data. Our agreement with Supabase includes its <a href="https://supabase.com/legal/dpa" target="_blank">Data Processing Addendum</a>. See <a href="https://supabase.com/privacy" target="_blank">Supabase's Privacy Policy</a>.</li>
+      <li><strong>Stripe</strong> — sells the yearly licence for the Windows app and handles its payments. See <a href="https://stripe.com/privacy" target="_blank">Stripe's Privacy Policy</a>.</li>
       <li><strong>Google (AdMob &amp; Google Play)</strong> — advertising and payment processing. See <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</li>
     </ul>
 
@@ -143,8 +166,8 @@
       <li>The financial data described in Section 2.2 is encrypted on-device with AES-256-GCM before it is transmitted or stored.</li>
       <li>Your encryption key is created on your device and is never stored on our servers in readable form.</li>
       <li>Your encrypted data is stored on <strong>Supabase infrastructure hosted in the United Kingdom</strong> (London).</li>
-      <li><strong>International transfers:</strong> the European Commission has decided that the United Kingdom protects personal data adequately, so data can be transferred there under Article 45 of the GDPR. Transfers by Supabase to other countries are covered by the Standard Contractual Clauses in its Data Processing Addendum. Our advertising and payments provider, Google LLC, may process some data (such as device identifiers and IP address) on servers in the United States. Such transfers are covered by Google's Standard Contractual Clauses and the EU–US Data Privacy Framework.</li>
-      <li>We retain your data for as long as your account is active. When you delete your account, your account, your licence data and your encrypted data are deleted from our database immediately. We do not keep backups of the database. Supabase may keep technical logs for a limited period afterwards.</li>
+      <li><strong>International transfers:</strong> the European Commission has decided that the United Kingdom protects personal data adequately, so data can be transferred there under Article 45 of the GDPR. Transfers by Supabase to other countries are covered by the Standard Contractual Clauses in its Data Processing Addendum. Our advertising and payments provider, Google LLC, may process some data (such as device identifiers and IP address) on servers in the United States. Such transfers are covered by Google's Standard Contractual Clauses and the EU–US Data Privacy Framework. Stripe may also process purchase data in the United States, under the safeguards described in its privacy policy.</li>
+      <li>We retain your data for as long as your account is active. When you delete your account, your account, your licence data and your encrypted data are deleted from our database immediately. We do not keep backups of the database. Supabase may keep technical logs for a limited period afterwards. If you bought a licence, deleting your account also cancels the subscription. Stripe and we keep the records of the sale for as long as tax law requires.</li>
       <li>You may request deletion of your account and all data at any time (see Section 7).</li>
     </ul>
 

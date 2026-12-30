@@ -102,14 +102,6 @@
       border-top: 1px solid #2a2a38;
       margin: 36px 0;
     }
-    .placeholder {
-      background: #241d10;
-      border: 1px solid #5a4a20;
-      color: #e8d9a8;
-      border-radius: 6px;
-      padding: 2px 6px;
-      font-size: 13px;
-    }
   </style>
 </head>
 <body>
@@ -118,7 +110,7 @@
     <div class="tagline">Personal Budget Manager</div>
 
     <h1>Privacy Policy</h1>
-    <div class="updated">Last updated: July 1, 2026</div>
+    <div class="updated">Last updated: December 30, 2026</div>
 
     <h2>1. Introduction</h2>
     <p>
@@ -139,17 +131,23 @@
     <p>When you create an account, we collect:</p>
     <ul>
       <li><strong>Email address</strong> — used for authentication and account recovery. Managed by Supabase.</li>
-      <li><strong>Password</strong> — stored only as a salted hash by our authentication provider; we never store it in plain text.</li>
+      <li><strong>Password</strong> — sent over an encrypted connection to our authentication provider, Supabase, when you sign up, sign in or change it, and stored there only as a salted hash. It is never stored in plain text.</li>
+      <li><strong>Display name</strong> (optional) — if you set one in Settings, it is stored with your account and is not end-to-end encrypted.</li>
+      <li><strong>Technical logs</strong> — Supabase records connection details, such as your IP address and the time of a request, to run and secure the service.</li>
     </ul>
 
     <h3>2.2 Financial Data</h3>
     <p>
-      All financial data you enter (accounts, budgets, transactions, categories) is
-      <strong>encrypted on your device using AES-256-GCM</strong> before it is stored locally
-      or synced to our servers. The encryption key is derived from your password on your device
-      and is never stored on our servers in readable form. As a result,
-      <strong>we cannot read your financial data stored in our database</strong> — we only ever
-      hold it as encrypted, unintelligible ciphertext.
+      The names, amounts and descriptions you enter (accounts, budgets, transactions, categories) are
+      <strong>encrypted on your device using AES-256-GCM</strong> before they are stored locally
+      or synced to our servers. The encryption key is created on your device and is stored on our
+      servers only in encrypted form, protected by a key derived from your password. As a result,
+      <strong>we cannot read this data in our database</strong>: we only hold it as ciphertext.
+    </p>
+    <p>
+      Some technical information is not encrypted, because syncing needs it: when each record was
+      created, changed or deleted, which records are linked to each other, and the month a budget
+      amount applies to.
     </p>
 
     <h3>2.3 Advertising Data</h3>
@@ -212,17 +210,17 @@
     <h2>4. Who We Share Data With (Processors)</h2>
     <p>We use the following service providers to operate Orza:</p>
     <ul>
-      <li><strong>Supabase</strong> — hosts your account and your encrypted data. We have a Data Processing Agreement in place with Supabase. See <a href="https://supabase.com/privacy" target="_blank">Supabase's Privacy Policy</a>.</li>
+      <li><strong>Supabase</strong> — hosts your account and your encrypted data. Our agreement with Supabase includes its <a href="https://supabase.com/legal/dpa" target="_blank">Data Processing Addendum</a>. See <a href="https://supabase.com/privacy" target="_blank">Supabase's Privacy Policy</a>.</li>
       <li><strong>Google (AdMob &amp; Google Play)</strong> — advertising and payment processing. See <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</li>
     </ul>
 
     <h2>5. Data Storage, Transfers and Security</h2>
     <ul>
-      <li>Financial data is encrypted on-device with AES-256-GCM before it is transmitted or stored.</li>
-      <li>Your encryption key is derived from your password on your device and is never stored on our servers in readable form.</li>
-      <li>Your encrypted data is stored on <strong>Supabase infrastructure hosted in the European Union</strong>.</li>
-      <li><strong>International transfers:</strong> our advertising and payments provider, Google LLC, may process some data (such as device identifiers and IP address) on servers in the United States. Such transfers are covered by Google's Standard Contractual Clauses and the EU–US Data Privacy Framework.</li>
-      <li>We retain your data for as long as your account is active. When you delete your account, your personal and encrypted data are removed from our live systems, and from backups within <span class="placeholder">[e.g. 30]</span> days.</li>
+      <li>The financial data described in Section 2.2 is encrypted on-device with AES-256-GCM before it is transmitted or stored.</li>
+      <li>Your encryption key is created on your device and is never stored on our servers in readable form.</li>
+      <li>Your encrypted data is stored on <strong>Supabase infrastructure hosted in the United Kingdom</strong> (London).</li>
+      <li><strong>International transfers:</strong> the European Commission has decided that the United Kingdom protects personal data adequately, so data can be transferred there under Article 45 of the GDPR. Transfers by Supabase to other countries are covered by the Standard Contractual Clauses in its Data Processing Addendum. Our advertising and payments provider, Google LLC, may process some data (such as device identifiers and IP address) on servers in the United States. Such transfers are covered by Google's Standard Contractual Clauses and the EU–US Data Privacy Framework.</li>
+      <li>We retain your data for as long as your account is active. When you delete your account, your account and your encrypted data are deleted from our database immediately. We do not keep backups of the database. Supabase may keep technical logs for a limited period afterwards.</li>
       <li>You may request deletion of your account and all data at any time (see Section 7).</li>
     </ul>
 
@@ -241,7 +239,7 @@
       <li><strong>Erase</strong> your account and all associated data — via Settings → Delete account, or by contacting us</li>
       <li><strong>Data portability</strong> — export your financial data through the app's export feature</li>
       <li><strong>Restrict</strong> or <strong>object</strong> to certain processing</li>
-      <li><strong>Withdraw consent</strong> for advertising at any time, via your device's ad settings or the in-app consent options</li>
+      <li><strong>Withdraw consent</strong> for advertising at any time, via Settings → Ad privacy choices, where shown, or your device's ad settings</li>
     </ul>
     <p>
       For account deletion instructions, visit:

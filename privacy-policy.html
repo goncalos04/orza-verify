@@ -14,7 +14,7 @@
     <a class="brand" href="index.html"><svg viewBox="0 0 66 66" aria-hidden="true"><clipPath id="coin"><circle cx="33" cy="33" r="33"/></clipPath><g clip-path="url(#coin)"><path class="mark-jib" d="M0 0H37Q33 27 7 49H0Z"/><path class="mark-main" d="M44 0H66V49H16Q41 27 44 0Z"/><path class="mark-main" d="M0 55.500H66V66H0Z"/></g></svg>orza</a>
     <div class="sheet">
     <h1>Privacy Policy</h1>
-    <div class="updated">Last updated: December 31, 2026</div>
+    <div class="updated">Last updated: January 1, 2027</div>
 
     <h2>1. Introduction</h2>
     <p>
@@ -36,6 +36,7 @@
     <ul>
       <li><strong>Email address</strong> — used for authentication and account recovery. Managed by Supabase.</li>
       <li><strong>Password</strong> — sent over an encrypted connection to our authentication provider, Supabase, when you sign up, sign in or change it, and stored there only as a salted hash. It is never stored in plain text.</li>
+      <li><strong>Leaked password check</strong> — when you choose a new password, the app checks whether it has appeared in a known data leak, using the Pwned Passwords service of Have I Been Pwned. Your device sends only the first 5 characters of a 40-character code calculated from the password (its SHA-1 hash), never the password or the full code. The service also receives your IP address, as with any internet request, but not your email address.</li>
       <li><strong>Display name</strong> (optional) — if you set one in Settings, it is stored with your account and is not end-to-end encrypted.</li>
       <li><strong>Technical logs</strong> — Supabase records connection details, such as your IP address and the time of a request, to run and secure the service.</li>
     </ul>
@@ -159,6 +160,7 @@
       <li><strong>Supabase</strong> — hosts your account, your licence data and your encrypted data. Our agreement with Supabase includes its <a href="https://supabase.com/legal/dpa" target="_blank">Data Processing Addendum</a>. See <a href="https://supabase.com/privacy" target="_blank">Supabase's Privacy Policy</a>.</li>
       <li><strong>Stripe</strong> — sells the yearly licence for the Windows app and handles its payments. See <a href="https://stripe.com/privacy" target="_blank">Stripe's Privacy Policy</a>.</li>
       <li><strong>Google (AdMob &amp; Google Play)</strong> — advertising and payment processing. See <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</li>
+      <li><strong>Have I Been Pwned</strong> — checks new passwords against known data leaks, as described in Section 2.1. See <a href="https://haveibeenpwned.com/Privacy" target="_blank">its Privacy Policy</a>.</li>
     </ul>
 
     <h2>5. Data Storage, Transfers and Security</h2>
